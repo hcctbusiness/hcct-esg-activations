@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2026-01-01",
+      "h": "6a7d1c23c906cd12df4cf731a078bd9391edef643803321fcef824acece9705b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-esg-registry-2026-12",
+  "prefix": "6",
+  "product": "esg",
+  "registry_version": 1,
+  "signature": "v2AcEOFCoGUCsJwUK6fn0h7Bl5-uDNJ8K_jxcoaPNrMxNA0dNozUcjmuw9DzJ5TAVNI0HMHgCC3NwFnD7CifGQ",
+  "version": 1
+}
