@@ -1,10 +1,677 @@
 {
-  "entries": [],
+  "entries": [
+    {
+      "e": "2027-12-13",
+      "h": "001b390055a704de6dfd3a95ba715bf6725b70100d52d5cbe102d4b9eb9ebde4",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "004be453b3c2174169c7bdce650fbf7cf976c1dac0f0d6a920c970b60d275837",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0130a1e3bae0b39b1bfb0a1df7849961b0e2403a3a6689d8c92ed07356190751",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "018166ea087f2d1132353991176cae63385121e6a072ef7e4da8ecfadd5d6c8e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "019a788b6fbace6b39877590b960b1bf6f336b7aa97f584360c5352aa647ec62",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "01d99b5a58288ed456262eb6e0c41833270ced6ace98dcce0e38342f8b5a3146",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "01f487a7a729694a71a6f00f84347066aecc1a8eb23842f09c7ac0d00efb6c6b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "02393a020a98cb917b7039390fb02e57fa1cd974210391c6c8c52d7a96d9d0d3",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "023c661b9f22cbcb411e1dbc2acfcb1a066954d3c1180d61ebba4f65756d30b8",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "025b98b901c7fbc16da45e8781cc9def9301aabd10c456d3675f2d9104c980c3",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "027dc26dcb737c7ff7b3b1af688e6e82fba87484e107b3eb4c29307b1f8d2f49",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "02906412349a45c037809fa708e83eafbcc6f43b9e1a88b725f544d7f0c0e44e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "029d413d3d5d754fd3ee66af2f7f721e1849036a368cffdce15cf1e8d6697ec0",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "034002749f6a00e27e67450059ec2e0bdd9d70478f359fba08bd08e0cc5adf34",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "039daa0fefa16742d7a42b81f5eecfab368fbe15e774f19e9c1ff2461be8df7b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "03baf58e2a9fbdc9cb8bba637253870c53495e06540320a1b4c543931612793e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "03dfc2b496094e76f4a46370cc57f31014f2a5da2307b5bffab8af964d5add32",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "03e320d2ba5e0119189478300a1ba66ec30f54cebd09ae1696d3da2755bdedf3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0413ea3972e4dc8e7872aec233da83fd1789421f41a1881b6e9bc6531f43eeca",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0433c8e8217905a26e9ae7a8faf422b1b35a8735dff84b5fc1bd477633036465",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "04fc5b5952315f02a06be775276add815117afe7f62d1842df62e0d3f29e1f64",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0528bfbb6e484ff232aaf87bc4c55ebe0b7978a8f2fef17d678592249660bce3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "05300169125ee1c5caba92f95700de758c0ef69874d75ef93f654085ecb60686",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "05755f3fc6854b2c2c09ee912ffa73c862d81a1e1bba457e645d73b8b12d32e8",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0580551d60e4f2a436006793fe5527ef32c51720fb7029558a0a48d91da1fe9b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "058a844d540bf193484db5db8f8e652f05c71b3b9b1f93a7f982e8fe333d1857",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "05a14eb0344c1fcb5477916576e0af79bf9ee3fde74c731256dc95b079f7b75a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "05aa9d1580e9d880495a9128463582ed250cc7b72fe666473f9ae2e7a8262511",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "05e0129e9fe599d88e7b5017e5e7c9d3ae2ee4af6b996e3955b5913d808f8d7e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "060b5c43dfc090df42a856626896e5c74249f14101459843c514ba7b9bf12233",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "064d97bb6c53b76aae6f2e2a8b612f7a2ddbe306164f45e2e9a9a850222860de",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "06507d8739d51cbf4effd33bf6a1931c7dd81fdd13d25cbfb631e32509b97713",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "066f6657f39e873ad653531a5a7fd62dc34edeba4274148f4c0d49aacb6222ee",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "068f5116a38f10ae0fc702e068156999b715f99fd4b3b464ebebc2ac4b2d3413",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "06a26e9b17948395a4749eabf51d57b1549dc56f4f39b1df316f008137efb4ca",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "06a72dabcafd72dc1a884eba0670ea68582e499ad019f4c7a6cb93f1a3a84251",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "06ea8ae85d6b0f22462a8699ff43a8b22b5a2b31c14eaebed76d85761f131533",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "06f4ef77d7192e36501a8b907ca0a2aae5bae5b15acbb364035305252db7b76e",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "07aac28ad64a1a4ec993d7cd4341e000e915b043389fcc5194aa87fdb3981238",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "08173f6b6c412faa32b1e5ecc9f66c55d359ddbaf9328397e4af7620c9af4a5a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0823ca28aca32b4e4474b065e4ab52decde121efbde725a5d2f689c0c9a349c6",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0859eb6282eafee012a74381ae9657123c66745f091686e64a227bd9bc1df1d4",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "085fa87f7840d89f8b82d951408815296d1936869d2959db1f20e54dae2e602b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "088a184657db6c34c5daf1c66719c39eb68daa654080c7083e83eaa3fe21d673",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "089376ad23c2cd1f20660ae58176b110aaa52bc18967b7995886ae8ae74534a3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "096f829be59d82fdbf9e967297605d4147808a2d04fddaec9fdcffb4c784d725",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "098d90355d9828eab6fa6b3c6e7892b650308f7bfc5bf995fbcb3abda198f774",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "09fb5dc040c8ae179ed66cf4280def730155884803b443224ee3c09cb1db8375",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0a2559aff2af51e5e8b0b0fca90817a25ec9b39c1e2b361a45a6d91867444e7d",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0a9083fda8f93bb2d98ac90b0c5a8c69706102d83ca51b38be001fa21a02382c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0a9b977991d1a761713e6bfee5444fe9c19ff44545df7ca2f980d46caf6ecc34",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0b5869ae5086f3ed0ce15c1968dc97936c983aaae92c5f10711c0ef489ce8af2",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0b847c6620176d7455420b7c881477837bb9726c8de4439fe28fc37dc6e0ab1e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0b9e1777278e2a84b99e9b144e45ddc45538e9fc9e0d16954cccd6a3f606d71a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0bbce945158b43047fee16efa7deb4ee0a04abf3005f428bd6b77d46145082d6",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0bbd56e1607c336200f7ceae9c4a67ea79b4f84045f17e105251c09348c14468",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0bccdbe57c2539298733e5e09e54a478305885432e7074599a1f5bc8f8493f82",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0bf044ee55b384e6443e001a0ae0b7a7ea7e172de50d2ed70e4306dc09c1d26c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0c044fe7b16d66a345d35ac5b7cdfb75f02bc169419c43f362aaf109f5f5ef61",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0ce388de29238a238e95c02feee6a5c6123ac6a7b63e5bf14bd3db636f80acee",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0d507dc342c60922cac25049e05716f3850c612a9511858648569c52c94b3379",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0d9b41226313cbb7fa7953a1fad5b34546b0349cadce557dfedfe8520cc4898c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0db114c2127bdfce1ba63b018eb9084425e7455b4a41fc4265727ff7a2e47ba8",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0df633d2261388e4498d24a0a96f394cf76b1f9e2f63c22e1762f32dfc8d487f",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0e2f89670587b6e239872143bea94b2770e19b3e6f557c9c958f153c689529a9",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0e35bed25ab8428d7057825ddf3ed267602fc17d3bb4c10814d54fc7f5bc157f",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0e3fc139a04477ed9e4783dbc57a544efbdee9cef96e75fcac3c61a5fe20337b",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0e641314df34534a80ead9998e8693a95b0797514efb27fdfc9cca7936f6777c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0ec39b8729d85cf89e28fecc97bde6a446fc5276a7aebaa496228ff8e5a91c47",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0ed865c444258cfcda240cfb1cdf62e3bbd5f55bd8bf9aaea7e689cc7182006a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0f2b8f11d54a3b2a026c0a7338c95d7f8856d0973952f238d0814e225474b685",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0f5c5a5c33c95b010e652090733b976470a10d94d64014e99c2b44835808c551",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "BUNDLE",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0f92b77805dd39ce1ea74daced0bc231ca32a5e37c21bb29ece2d4a0c5062887",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "GLOBAL",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0fdc12d7d5bf3a60d932a53d0d1259970c82ed60806d9a7b121db3c17310332c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "HK",
+      "x": 0
+    }
+  ],
   "format": "hcct-registry-shard/2",
   "key_id": "hcct-esg-registry-2026-12",
   "prefix": "0",
   "product": "esg",
-  "registry_version": 2,
-  "signature": "Vy5iljAjXoOHvRZNCZSE8NYLFb2N2TdAFcC8xMJ6dcZnVYb5HJiiBgke66e3KY2Q8OPWy0aMyplAWF9D8jBf3g",
-  "version": 2
+  "registry_version": 3,
+  "signature": "csIy50hVKnTmpDaHyO8nGFOjSyvagEXS97qgeXbg57Nx3s6-mYquVQaPEqPnTxQ2jwZV64ip_LfluR5mjT9TNA",
+  "version": 3
 }

@@ -1,12 +1,12 @@
 {
   "expires_at": "2026-12-28",
   "format": "hcct-registry-manifest/2",
-  "generated_at": "2026-12-14T01:22:16Z",
+  "generated_at": "2026-12-14T08:54:38Z",
   "issued_at": "2026-12-14",
   "key_id": "hcct-esg-registry-2026-12",
   "prefix_len": 1,
   "product": "esg",
-  "signature": "qPrlOnrIEbyfcMUHEZQ8RUybVH84oODr8oP-wVwSgdF1jUQ1rCVJV3XwiPZuoxiDxNSbeX3LXceJp7Nme9mKQg",
-  "total_entries": 5,
-  "version": 2
+  "signature": "uu46jlGIpa6_AjtkZfBKOj0DLFNFYT3d0vYlV7zeraYH6LcthYzqMfmUW1Thccty2_adJrdys4FTGzERzARCPA",
+  "total_entries": 1024,
+  "version": 3
 }
