@@ -14,7 +14,7 @@
   "key_id": "hcct-esg-registry-2026-12",
   "prefix": "2",
   "product": "esg",
-  "registry_version": 1,
-  "signature": "7V6aQDYTGP42sLEPdbhZ7j6Osijmwz28b2eaJpmwzApgRBD7h0XpiNpj9b-eAy_lKWgqE0rlxb6Ry1etn2PKgQ",
-  "version": 1
+  "registry_version": 2,
+  "signature": "1ygSdvknqLmBVBs4RwdIQq9svH4XCke3GkTPCy5TIntpIl8n9jZ-xnXNYBBUXFtkUdA3w-Vnx1q7CtvCO1LNQQ",
+  "version": 2
 }
